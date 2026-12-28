@@ -1,0 +1,788 @@
+[
+  {
+    "id": "p4",
+    "number": "P_01",
+    "title": "RP BIO HEADQUARTERS // SAMSEONG",
+    "typology": "COMMERCIAL / HEADQUARTERS",
+    "category": "Workplace",
+    "year": "2023",
+    "location": "Seoul, Samseong-dong",
+    "scaleGfa": "1,420 m²",
+    "aspect": "aspect-[3/4]",
+    "description": "A monolithic limestone grid facade headquarters in Samseong-dong, Seoul. Harmonizing precise volumetric rhythm, deep recessed loggias, and crystalline glass apertures.",
+    "featuredOnHome": true,
+    "order": 1,
+    "plates": [
+      {
+        "id": "plate-1792836435263-v54y",
+        "src": "/images/06_RP_BIO/RP01.jpg",
+        "caption": "01  Front elevation showing the stone facade and street."
+      },
+      {
+        "id": "plate-1792836446490-3ii5",
+        "src": "/images/06_RP_BIO/RP02.jpg",
+        "caption": "02 — High-angle corner view highlighting the modern facade."
+      },
+      {
+        "id": "plate-1792836455206-0ob9",
+        "src": "/images/06_RP_BIO/RP03.jpg",
+        "caption": "03 — Aerial perspective revealing the top floor terrace."
+      },
+      {
+        "id": "plate-1792836461983-4imq",
+        "src": "/images/06_RP_BIO/RP04.jpg",
+        "caption": "04 — Close-up of recessed glass balconies and windows."
+      },
+      {
+        "id": "plate-1792836472581-4mhf",
+        "src": "/images/06_RP_BIO/RP05.jpg",
+        "caption": "05 — Front view of the ground level during construction."
+      }
+    ]
+  },
+  {
+    "number": "P_02",
+    "title": "brick country house //  Uiwang",
+    "typology": "residential / house",
+    "category": "Residential",
+    "year": "",
+    "location": "Gyeonggi-do",
+    "scaleGfa": "200m2",
+    "aspect": "aspect-[16/9]",
+    "aspectRatio": "1600 / 900",
+    "description": "This residence in Uiwang seamlessly blends bold architectural geometry with a refined interior. The exterior features textured gray brick and an asymmetric roofline, while the interior celebrates openness with double-height ceilings.",
+    "featuredOnHome": false,
+    "order": 2,
+    "plates": [
+      {
+        "id": "plate-1792979880764-bu3l",
+        "src": "/images/07_UiwangHouse/uiwang01.jpg",
+        "caption": "01 — Modern geometric grey brick exterior."
+      },
+      {
+        "id": "plate-1792979886470-y01c",
+        "src": "/images/07_UiwangHouse/uiwang02.jpg",
+        "caption": "02 —Airy double-height minimalist living room."
+      },
+      {
+        "id": "plate-1792979892480-o6gt",
+        "src": "/images/07_UiwangHouse/uiwang03.jpg",
+        "caption": "03 — Sleek modern stairs and bright corridor."
+      },
+      {
+        "id": "plate-1792979900256-t5ok",
+        "src": "/images/07_UiwangHouse/uiwang04.jpg",
+        "caption": "04 — Minimalist open-plan kitchen and dining. "
+      },
+      {
+        "id": "plate-1792979905936-0nki",
+        "src": "/images/07_UiwangHouse/uiwang05.jpg",
+        "caption": "05 — Peaceful modern bedroom and study area."
+      },
+      {
+        "id": "plate-1792979917052-n47h",
+        "src": "/images/07_UiwangHouse/uiwang06.jpg",
+        "caption": "06 — Refined modern bathroom with clean lines."
+      },
+      {
+        "id": "plate-1792979922194-n7ny",
+        "src": "/images/07_UiwangHouse/uiwang07.jpg",
+        "caption": "07 — The warm illuminated exterior at night. "
+      },
+      {
+        "id": "plate-1792979927170-4ce2",
+        "src": "/images/07_UiwangHouse/uiwang08.jpg",
+        "caption": "08 —Herringbone wood floor interior detail."
+      }
+    ],
+    "id": "p_1792478845336"
+  },
+  {
+    "id": "p1",
+    "number": "P_03",
+    "title": "MONC. HAIR ATELIER // SEOUL",
+    "typology": "COMMERCIAL / INTERIOR",
+    "category": "Commercial",
+    "year": "2024",
+    "location": "Seoul, Sinsa-dong",
+    "scaleGfa": "185 m²",
+    "aspect": "aspect-auto",
+    "description": "The monc salon features a sophisticated minimalist aesthetic defined by stark contrasts and sleek industrial elements. Crisp white walls and exposed ceilings pair with brushed stainless steel fixtures and dark textured partitions, creating a refined, modern ambiance.",
+    "featuredOnHome": false,
+    "order": 3,
+    "plates": [
+      {
+        "id": "plate-1792978424484-jzh6",
+        "src": "/images/05_monc/monc1.jpg",
+        "caption": "01 — Reception with a metallic desk and backlit logo."
+      },
+      {
+        "id": "plate-1792978432820-y07w",
+        "src": "/images/05_monc/monc1-1.jpg",
+        "caption": "02 — Modern styling station with minimalist lighting."
+      },
+      {
+        "id": "plate-1792978439366-sfea",
+        "src": "/images/05_monc/monc2.jpg",
+        "caption": "03 —Sharp lines and metallic details of styling chairs."
+      },
+      {
+        "id": "plate-1792978449519-eyxq",
+        "src": "/images/05_monc/monc3.jpg",
+        "caption": "04 — Parallel stainless steel mirrors on white walls."
+      },
+      {
+        "id": "plate-1792978455078-c9nh",
+        "src": "/images/05_monc/monc4.jpg",
+        "caption": "05 — Open interior showing industrial ceiling structures."
+      },
+      {
+        "id": "plate-1792978461302-d1p3",
+        "src": "/images/05_monc/monc5.jpg",
+        "caption": "06 — Textured charcoal unit for retail product display. "
+      },
+      {
+        "id": "plate-1792978471906-r26s",
+        "src": "/images/05_monc/monc6.jpg",
+        "caption": "07 — Storefront with brushed steel and glass panels."
+      },
+      {
+        "id": "plate-1792978479692-lf5f",
+        "src": "/images/05_monc/monc7.jpg",
+        "caption": "08 —Contrast between dark shelving and bright area. "
+      }
+    ],
+    "aspectRatio": "1200 / 1405"
+  },
+  {
+    "id": "p_1792835281709",
+    "number": "P_04",
+    "title": "Hanil Corporate Center",
+    "typology": "workplace / commercial",
+    "category": "Workplace",
+    "year": "",
+    "location": "Changwon",
+    "scaleGfa": "1,5801 m²",
+    "aspect": "aspect-auto",
+    "description": "This modern corporate building blends minimalist gray brick facades with expansive glass walls. A central open-air courtyard with lush bamboo provides a tranquil, nature-integrated ambiance. Interiors feature industrial-chic elements like stainless steel and vibrant neon accents, offering a sophisticated and highly functional dynamic workspace.",
+    "order": 4,
+    "plates": [
+      {
+        "id": "plate-1792835324813-cm6l",
+        "src": "/images/02_hanil/HAN01.jpg",
+        "caption": "Modern exterior with gray brick and glass facade."
+      },
+      {
+        "id": "plate-1792835359023-dsht",
+        "src": "/images/02_hanil/HAN02.jpg",
+        "caption": "Building exterior during the construction phase."
+      },
+      {
+        "id": "plate-1792835384751-gqj5",
+        "src": "/images/02_hanil/HAN03.jpg",
+        "caption": "Inner courtyard featuring glass balconies."
+      },
+      {
+        "id": "plate-1792835415421-qqvq",
+        "src": "/images/02_hanil/HAN04.jpg",
+        "caption": "Ground-level courtyard landscaping with bamboo."
+      },
+      {
+        "id": "plate-1792835445731-5o2w",
+        "src": "/images/02_hanil/HAN05.jpg",
+        "caption": "Mid-level view of bamboo against glass windows."
+      },
+      {
+        "id": "plate-1792835487547-mngl",
+        "src": "/images/02_hanil/HAN06.jpg",
+        "caption": "Upper walkway overlooking the central courtyard."
+      },
+      {
+        "id": "plate-1792835535637-txpr",
+        "src": "/images/02_hanil/HAN07.jpg",
+        "caption": "07 — Architectural Plate View"
+      },
+      {
+        "id": "plate-1792835566159-y9un",
+        "src": "/images/02_hanil/HAN08.jpg",
+        "caption": "Industrial-chic cafe interior with steel and neon."
+      }
+    ]
+  },
+  {
+    "id": "p_1792977574504",
+    "number": "P_05",
+    "title": "Gapyeong Villa House",
+    "typology": "residential / house",
+    "category": "Residential",
+    "year": "",
+    "location": "Gyeonggi-do",
+    "scaleGfa": "180 m²",
+    "aspect": "aspect-auto",
+    "description": "A modern concrete villa located on the serene banks of the Bukhan River in Gapyeong. The design emphasizes a seamless connection between interior spaces and the surrounding landscape, featuring expansive glass walls that offer breathtaking views of the water and lush green mountains.",
+    "order": 5,
+    "plates": [
+      {
+        "id": "plate-1792977680542-9l6j",
+        "src": "/images/01_GapyeongHouse/gallery_01.jpg",
+        "caption": "01 — Modern villas along the scenic riverbank."
+      },
+      {
+        "id": "plate-1792977690515-hyjj",
+        "src": "/images/01_GapyeongHouse/gallery_02.jpg",
+        "caption": "02 —Concrete terrace offering framed river views."
+      },
+      {
+        "id": "plate-1792977698413-u4tz",
+        "src": "/images/01_GapyeongHouse/gallery_03.jpg",
+        "caption": "03 — Minimalist exterior stairs and courtyard area."
+      },
+      {
+        "id": "plate-1792977713723-62xh",
+        "src": "/images/01_GapyeongHouse/gallery_04.jpg",
+        "caption": "04 —Dining area with floor-to-ceiling glass doors"
+      },
+      {
+        "id": "plate-1792977719815-pj2f",
+        "src": "/images/01_GapyeongHouse/gallery_05.jpg",
+        "caption": "05 — Open-plan kitchen facing the waterfront."
+      },
+      {
+        "id": "plate-1792977725493-wr5s",
+        "src": "/images/01_GapyeongHouse/gallery_06.jpg",
+        "caption": "06 — Freestanding bathtub with a panoramic view."
+      }
+    ]
+  },
+  {
+    "id": "p_1792982999744",
+    "number": "P_06",
+    "title": "Hyeopjae Villa House",
+    "typology": "residential / house",
+    "category": "Residential",
+    "year": "",
+    "location": "Jeju",
+    "scaleGfa": "280",
+    "aspect": "aspect-auto",
+    "description": "This vertical villa in Jeju features a striking red brick facade and expansive glass openings. The design balances privacy with panoramic views, offering luxury amenities like a glass-roofed pool and warm wooden interiors. It harmonizes modern vertical living with the island's unique misty landscape.",
+    "order": 6,
+    "plates": [
+      {
+        "id": "plate-1792983097092-uunb",
+        "src": "/images/18_Jejuhouse/hyup01.jpg",
+        "caption": "01 — Tall red brick facade with modern glass features. "
+      },
+      {
+        "id": "plate-1792983101470-5so5",
+        "src": "/images/18_Jejuhouse/hyup02.jpg",
+        "caption": "02 —Vertical architecture rising through the mist."
+      },
+      {
+        "id": "plate-1792983105705-0esp",
+        "src": "/images/18_Jejuhouse/hyup03.jpg",
+        "caption": "03 —Sheltered patio area amidst the pine forest. "
+      },
+      {
+        "id": "plate-1792983111956-8xzj",
+        "src": "/images/18_Jejuhouse/hyup04.jpg",
+        "caption": "04 —Indoor lap pool under a panoramic glass roof. "
+      },
+      {
+        "id": "plate-1792983130347-aa9p",
+        "src": "/images/18_Jejuhouse/hyup05.jpg",
+        "caption": "05 — Minimalist dining area with solid wood furniture. "
+      },
+      {
+        "id": "plate-1792983140800-o4ao",
+        "src": "/images/18_Jejuhouse/hyup06.jpg",
+        "caption": "06 —Elegant interior hallway with herringbone floors."
+      }
+    ]
+  },
+  {
+    "number": "P_07",
+    "title": "HU Office Headquarters",
+    "typology": "workplace / commercial",
+    "category": "Workplace",
+    "year": "",
+    "location": "Seoul",
+    "scaleGfa": "2,320 m²",
+    "aspect": "aspect-[2/3]",
+    "aspectRatio": "1324 / 1920",
+    "description": "The HU Office Headquarters exemplifies timeless modernism through a rational gridded facade and high-quality stone finishes. This 12-story structure masterfully balances solid materiality with transparent glass, featuring integrated terraces. Its simple form conveys stability and urban elegance.",
+    "featuredOnHome": false,
+    "order": 7,
+    "plates": [
+      {
+        "id": "plate-1792978245876-tn4k",
+        "src": "/images/04_HU/HU01.jpg",
+        "caption": "01 —Frontal view showcasing the gridded stone facade."
+      },
+      {
+        "id": "plate-1792978252510-qf76",
+        "src": "/images/04_HU/HU02.jpg",
+        "caption": "02 — Corner view highlighting the stepped terrace gardens."
+      },
+      {
+        "id": "plate-1792978258986-0yzl",
+        "src": "/images/04_HU/HU03.jpg",
+        "caption": "03 — Modern structure blending into the urban streetscape"
+      },
+      {
+        "id": "plate-1792978267712-o5ms",
+        "src": "/images/04_HU/HU04.jpg",
+        "caption": "04 — Project data and material palette for the building."
+      },
+      {
+        "id": "plate-1792978277428-t7ff",
+        "src": "/images/04_HU/HU05.jpg",
+        "caption": "05 — Ground floor detail showing transparency and stone."
+      }
+    ],
+    "id": "p_1792638646949"
+  },
+  {
+    "number": "P_08",
+    "title": "Modular Reflective Exhibition Space",
+    "typology": "culture / Exhibition",
+    "category": "Culture",
+    "year": "",
+    "location": "Seoul",
+    "scaleGfa": "160m2",
+    "aspect": "aspect-auto",
+    "aspectRatio": "740 / 523",
+    "description": "This minimalist exhibition space pairs raw polished concrete with crisp white walls and subtle wood accents. The centerpiece is a series of modular, mirrored stainless steel plinths. These versatile blocks can be reconfigured from a solid mass into scattered pedestals, offering dynamic and highly flexible layouts for diverse artistic displays.",
+    "featuredOnHome": false,
+    "order": 8,
+    "plates": [
+      {
+        "id": "plate-1792982498993-wjtb",
+        "src": "/images/15_Exhibition_01/EX_00.gif",
+        "caption": "01 — Open gallery with modular mirrored center"
+      },
+      {
+        "id": "plate-1792982507863-l5jm",
+        "src": "/images/15_Exhibition_01/EX_01.jpg",
+        "caption": "02 — Close-up of reflective modular installations."
+      },
+      {
+        "id": "plate-1792982512208-lhpn",
+        "src": "public/images/15_Exhibition_01/EX_02.jpg",
+        "caption": "03 —Versatile counter layout for display needs."
+      },
+      {
+        "id": "plate-1792982516687-xfmx",
+        "src": "public/images/15_Exhibition_01/EX_03.jpg",
+        "caption": "04 — Vertical pillars creating a rhythmic partition"
+      },
+      {
+        "id": "plate-1792982524382-e98f",
+        "src": "public/images/15_Exhibition_01/EX_04.jpg",
+        "caption": "05 — Staggered blocks fostering dynamic movement. "
+      },
+      {
+        "id": "plate-1792982530079-vu02",
+        "src": "public/images/15_Exhibition_01/EX_05.jpg",
+        "caption": "06 — High-contrast reflections on clustered modules"
+      },
+      {
+        "id": "plate-1792982539428-7l8c",
+        "src": "public/images/15_Exhibition_01/EX_06.jpg",
+        "caption": "07 — Transitioning from a focal point to units."
+      },
+      {
+        "id": "plate-1792982549350-u20n",
+        "src": "public/images/15_Exhibition_01/EX_07.jpg",
+        "caption": "08 —Dispersed blocks as pedestals or seating."
+      }
+    ],
+    "id": "p_1792656876171"
+  },
+  {
+    "number": "P_09",
+    "title": "bon hotel // suwon",
+    "typology": "commercial / hotel",
+    "category": "Renovation",
+    "year": "",
+    "location": "Gyeonggi-do",
+    "scaleGfa": "1250m2",
+    "aspect": "aspect-square",
+    "aspectRatio": "800 / 826",
+    "description": "The Hotel Bon features a striking minimalist white facade defined by a strict geometric grid of deep-set square windows. Its ground floor contrasts with open glass storefronts, dedicated entries for the lobby and restaurant, and warm interior lighting, creating a modern and sophisticated presence.",
+    "featuredOnHome": false,
+    "order": 9,
+    "plates": [
+      {
+        "id": "plate-1792978093025-paej",
+        "src": "/images/03_HOTEL_BON/hotel-bon01.jpg",
+        "caption": "01 —Front elevation of the minimalist white grid facade "
+      },
+      {
+        "id": "plate-1792978100208-hct1",
+        "src": "/images/03_HOTEL_BON/hotel-bon02.jpg",
+        "caption": "02 —Perspective view highlighting the deep-set windows "
+      }
+    ],
+    "id": "p_1792475939172"
+  },
+  {
+    "number": "P_10",
+    "title": "Millak Detached House",
+    "typology": "RESIDENTIAL / house",
+    "category": "Residential",
+    "year": "2025",
+    "location": "Uijeongbu si",
+    "scaleGfa": "220 m²",
+    "aspect": "aspect-auto",
+    "aspectRatio": "1200 / 1801",
+    "description": "This detached house in Uijeongbu Millak embodies minimalist elegance through a blend of warm timber and crisp white tones. Strategic windows invite natural light, creating a serene, open-plan atmosphere. The design prioritizes functional simplicity, offering a modern sanctuary for tranquil living.",
+    "featuredOnHome": false,
+    "order": 10,
+    "plates": [
+      {
+        "id": "plate-1792982069205-98rd",
+        "src": "/images/13_Uijeongbuhouse/UJH01.jpg",
+        "caption": "01 — Sun-drenched living space with warm wood floors. "
+      },
+      {
+        "id": "plate-1792982073675-aevz",
+        "src": "/images/13_Uijeongbuhouse/UJH02.jpg",
+        "caption": "02 — Sleek monochrome bathroom with modern fixtures. "
+      },
+      {
+        "id": "plate-1792982078071-962q",
+        "src": "/images/13_Uijeongbuhouse/UJH03.jpg",
+        "caption": "03 — Minimalist hallway featuring clean white lines. "
+      },
+      {
+        "id": "plate-1792982082539-izfg",
+        "src": "/images/13_Uijeongbuhouse/UJH04.jpg",
+        "caption": "04 —Elegant kitchen corner with natural wood textures."
+      },
+      {
+        "id": "plate-1792982089607-iqs3",
+        "src": "/images/13_Uijeongbuhouse/UJH05.jpg",
+        "caption": "05 —Scandi-style open living area with high ceilings."
+      },
+      {
+        "id": "plate-1792982096429-gtay",
+        "src": "/images/13_Uijeongbuhouse/UJH06.jpg",
+        "caption": "06 — Contemporary vanity with a minimalist aesthetic. "
+      },
+      {
+        "id": "plate-1792982102573-ocs4",
+        "src": "/images/13_Uijeongbuhouse/UJH07.jpg",
+        "caption": "07 — Geometric light play in a serene corner. "
+      }
+    ],
+    "id": "p_1792656410928"
+  },
+  {
+    "id": "p_1792982771206",
+    "number": "P_11",
+    "title": "Oriental Medical Clinic Building",
+    "typology": "COMMERCIAL / hospital",
+    "category": "Commercial",
+    "year": "2026",
+    "location": "Pyeongtaek",
+    "scaleGfa": "260m2",
+    "aspect": "aspect-auto",
+    "description": "This minimalist clinic blends raw concrete, warm wood, and glass. Centered on an 'insertion and void' concept, the design creates dynamic interiors with high ceilings and diagonal wood paneling. A concrete frame encloses a transparent glass skin, striking a balance between solid mass and light.",
+    "order": 11,
+    "plates": [
+      {
+        "id": "plate-1792982827558-paa5",
+        "src": "/images/17_WellnessCenter/WCENTER01.jpg",
+        "caption": "01 —Modern facade with concrete frame and glass skin."
+      },
+      {
+        "id": "plate-1792982834028-7cmh",
+        "src": "/images/17_WellnessCenter/WCENTER02.jpg",
+        "caption": "02 — Upward view of the sleek glass curtain wall."
+      },
+      {
+        "id": "plate-1792982838820-8w66",
+        "src": "/images/17_WellnessCenter/WCENTER03.jpg",
+        "caption": "03 — Diagram of mass composition and material palette."
+      },
+      {
+        "id": "plate-1792982847650-jm9h",
+        "src": "/images/17_WellnessCenter/WCENTER04.jpg",
+        "caption": "04 — High-ceiling interior with raw exposed concrete."
+      },
+      {
+        "id": "plate-1792982855772-w6kv",
+        "src": "/images/17_WellnessCenter/WCENTER05.jpg",
+        "caption": "05 — Wooden staircase detail against concrete walls."
+      },
+      {
+        "id": "plate-1792982871772-p9qd",
+        "src": "/images/17_WellnessCenter/WCENTER06.jpg",
+        "caption": "06 —Main interior featuring diagonal wood paneling."
+      }
+    ]
+  },
+  {
+    "number": "P_12",
+    "title": "Seocho-dong Commercial-Residential Building",
+    "typology": "RESIDENTIAL / commercial",
+    "category": "Residential",
+    "year": "",
+    "location": "Seocho-dong",
+    "scaleGfa": "450 m²",
+    "aspect": "aspect-auto",
+    "aspectRatio": "1200 / 1434",
+    "description": "This multi-purpose building in Seocho-dong features a striking brick facade with a dynamic, slanted silhouette. Its design maximizes natural light through strategically placed skylights and a private terrace, blending commercial ground space with refined residential interiors and urban style.",
+    "featuredOnHome": false,
+    "order": 12,
+    "plates": [
+      {
+        "id": "plate-1792981533142-b7d8",
+        "src": "/images/11_SeochoBD/seocho01.jpg",
+        "caption": "01 — Front facade with a dynamic brick silhouette."
+      },
+      {
+        "id": "plate-1792981537364-3s48",
+        "src": "/images/11_SeochoBD/seocho02.jpg",
+        "caption": "02 — Oblique view showing the slanted roofline."
+      },
+      {
+        "id": "plate-1792981543219-cjax",
+        "src": "public/images/11_SeochoBD/seocho03.jpg",
+        "caption": "03 —Bright dining area with rhythmic skylights."
+      }
+    ],
+    "id": "p_1792655999288"
+  },
+  {
+    "id": "p_1792981887762",
+    "number": "P_13",
+    "title": "Summer Pavilion Proposal",
+    "typology": "culture / Pavilion",
+    "category": "Culture",
+    "year": "",
+    "location": "British",
+    "scaleGfa": "",
+    "aspect": "aspect-auto",
+    "description": "This pavilion proposal explores the interplay between light and form through a monolithic concrete shell. Sculptural oculi frame the British sky, creating a meditative space where social interaction meets contemplative serenity. Its design seamlessly blurs the boundary between the interior and nature.",
+    "order": 13,
+    "plates": [
+      {
+        "id": "plate-1792981951153-3dfl",
+        "src": "/images/12_SummerPavilion/SP01.jpg",
+        "caption": "01 — Organic concrete forms filtered by natural light. "
+      },
+      {
+        "id": "plate-1792981959293-4sui",
+        "src": "/images/12_SummerPavilion/SP02.jpg",
+        "caption": "02 — Scenic lakeside vistas framed by fluid apertures."
+      }
+    ]
+  },
+  {
+    "number": "P_14",
+    "title": "Seogyo-dong LK",
+    "typology": "commercial /",
+    "category": "Commercial",
+    "year": "",
+    "location": "Seogyo-dong",
+    "scaleGfa": "580m2",
+    "aspect": "aspect-auto",
+    "aspectRatio": "600 / 400",
+    "description": "Located in the vibrant Seogyo-dong district, this commercial building showcases a sophisticated blend of grey stone, warm red brick, and natural wood. Its dynamic cantilevered volumes and expansive glass facades create an inviting urban presence, while the exterior stairs connect diverse levels seamlessly.",
+    "featuredOnHome": false,
+    "order": 14,
+    "plates": [
+      {
+        "id": "plate-1792980905806-ax1o",
+        "src": "/images/10_SeogyoBD/Seogyo01.jpg",
+        "caption": "01 — Building exterior showing modern tiered volumes."
+      },
+      {
+        "id": "plate-1792980911054-1mtt",
+        "src": "/images/10_SeogyoBD/Seogyo02.jpg",
+        "caption": "02 — Cantilevered stone mass above the brick entry."
+      },
+      {
+        "id": "plate-1792980916063-v7z7",
+        "src": "/images/10_SeogyoBD/Seogyo03.jpg",
+        "caption": "03 —Outdoor stairs connecting levels with brick walls."
+      },
+      {
+        "id": "plate-1792980922890-brrj",
+        "src": "/images/10_SeogyoBD/Seogyo04.jpg",
+        "caption": "04 — View of the balcony with wood-paneled ceilings. "
+      },
+      {
+        "id": "plate-1792980929168-iv3c",
+        "src": "/images/10_SeogyoBD/Seogyo05.jpg",
+        "caption": "05 — Integration of stone, brick, and wood textures."
+      },
+      {
+        "id": "plate-1795704493439-xpzu",
+        "src": "/images/10_SeogyoBD/Seogyo06.jpg",
+        "caption": "06 — Architectural Plate View"
+      }
+    ],
+    "id": "p_1792655857215"
+  },
+  {
+    "id": "p_1792982255517",
+    "number": "P_15",
+    "title": "university Industry-Academic Cluster Building",
+    "typology": "workplace / COMMERCIAL",
+    "category": "Workplace",
+    "year": "",
+    "location": "Seoul",
+    "scaleGfa": "3,280 m²",
+    "aspect": "aspect-auto",
+    "description": "This innovative facility features dynamic horizontal bands and stacked volumes that create a rhythmic facade. Integrating diverse collaborative zones with lush roof gardens, the design fosters synergy between academia and industry within a transparent, light-filled environment that connects to the city.",
+    "order": 15,
+    "plates": [
+      {
+        "id": "plate-1792982353334-xbe8",
+        "src": "/images/14_ClusterBuilding/CLUST01.jpg",
+        "caption": "01 — Facade with dynamic diagonal walkways and bands."
+      },
+      {
+        "id": "plate-1792982358673-cg86",
+        "src": "/images/14_ClusterBuilding/CLUST02.jpg",
+        "caption": "02 — Symmetrical massing with expansive glass glazing. "
+      },
+      {
+        "id": "plate-1792982365517-j2z4",
+        "src": "/images/14_ClusterBuilding/CLUST03.jpg",
+        "caption": "03 — Transparent corner view showcasing interior hubs. "
+      },
+      {
+        "id": "plate-1792982370352-tmmf",
+        "src": "/images/14_ClusterBuilding/CLUST04.jpg",
+        "caption": "04 —Aerial view of stacked volumes and roof gardens."
+      }
+    ]
+  },
+  {
+    "id": "p_1792982656595",
+    "number": "P_16",
+    "title": "Hanam Pavilio",
+    "typology": "COMMERCIAL",
+    "category": "Commercial",
+    "year": "",
+    "location": "Gyeonggi-do",
+    "scaleGfa": "",
+    "aspect": "aspect-auto",
+    "description": "This architectural project reimagines a traditional filling station as a sculptural pavilion in Hanam. Defined by bold, slanted concrete columns and a massive cantilevered roof, the design integrates functional fueling zones with a minimalist aesthetic that elevates the roadside experience.",
+    "order": 16,
+    "plates": [
+      {
+        "id": "plate-1792982705068-y2f7",
+        "src": "/images/16_hanamPavilion/HPavilion01.jpg",
+        "caption": "01 —Bold concrete columns support the expansive roof. "
+      }
+    ]
+  },
+  {
+    "number": "P_17",
+    "title": "Seojong Country House",
+    "typology": "RESIDENTIAL / house",
+    "category": "Residential",
+    "year": "",
+    "location": "gyeonggi-do",
+    "scaleGfa": "220 m²",
+    "aspect": "aspect-auto",
+    "aspectRatio": "1600 / 1014",
+    "description": "Located in the serene landscape of Yangpyeong, this residence blends industrial steel framing with refined brickwork. The gabled silhouette creates a striking presence against the mountains, while the high-ceilinged interiors offer an airy, light-filled sanctuary for modern country living.",
+    "featuredOnHome": false,
+    "order": 17,
+    "plates": [
+      {
+        "id": "plate-1792980233683-ivl7",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong01.jpg",
+        "caption": "01 — Modern gabled facade with grey brick and dark accents"
+      },
+      {
+        "id": "plate-1792980243429-prqg",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong02.jpg",
+        "caption": "02 — Steel frame structure emerging through the morning mist"
+      },
+      {
+        "id": "plate-1792980248790-so0f",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong03.jpg",
+        "caption": "03 — Detailed view of the rigid steel skeleton construction"
+      },
+      {
+        "id": "plate-1792980255455-i4h9",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong04.jpg",
+        "caption": "04 — Contemporary two-story volume nestled in the mountains"
+      },
+      {
+        "id": "plate-1792980260073-x9p1",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong05.jpg",
+        "caption": "05 —Vibrant yellow entrance door under a brick alcove"
+      },
+      {
+        "id": "plate-1792980265673-2rd8",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong06.jpg",
+        "caption": "06 — Architectural Plate View"
+      },
+      {
+        "id": "plate-1792980277615-lssr",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong07.jpg",
+        "caption": "07 —High-ceilinged living room with a bright mezzanine"
+      },
+      {
+        "id": "plate-1792980284057-i7yb",
+        "src": "/images/09_YangpyeongHouse/Yangpyeong08.jpg",
+        "caption": "08 — Minimalist dining area featuring a white brick wall "
+      }
+    ],
+    "id": "p_1792655498281"
+  },
+  {
+    "number": "P_18",
+    "title": "Gyeongju House",
+    "typology": "RESIDENTIAL / HOUSE",
+    "category": "Residential",
+    "year": "",
+    "location": "Gyeongju",
+    "scaleGfa": "250",
+    "aspect": "aspect-auto",
+    "aspectRatio": "900 / 600",
+    "description": "Set in historic Gyeongju, this modern house beautifully balances traditional ambiance with contemporary design. Contrasting volumes of textured dark basalt and smooth beige stone create a striking facade. Warm wooden decks connect the sleek concrete and stone structures with the serene landscape.",
+    "featuredOnHome": false,
+    "order": 18,
+    "plates": [
+      {
+        "id": "plate-1792980075827-kx76",
+        "src": "/images/08_GyeongjuHouse/Gyeongju01.jpg",
+        "caption": "01 — extual contrast between grey and beige stone."
+      },
+      {
+        "id": "plate-1792980081842-0yhu",
+        "src": "/images/08_GyeongjuHouse/Gyeongju02.jpg",
+        "caption": "02 — Expansive lawn area fronting the modern home."
+      },
+      {
+        "id": "plate-1792980091664-puc3",
+        "src": "/images/08_GyeongjuHouse/Gyeongju03.jpg",
+        "caption": "03 —Modular volumes featuring a large wooden deck."
+      },
+      {
+        "id": "plate-1792980098665-ogk9",
+        "src": "/images/08_GyeongjuHouse/Gyeongju04.jpg",
+        "caption": "04 —The house nestled within the Gyeongju plains."
+      },
+      {
+        "id": "plate-1792980103427-b1gu",
+        "src": "/images/08_GyeongjuHouse/Gyeongju05.jpg",
+        "caption": "05 —Strong geometric lines of the basalt facade. "
+      },
+      {
+        "id": "plate-1792980109851-kmnn",
+        "src": "/images/08_GyeongjuHouse/Gyeongju06.jpg",
+        "caption": "06 — Minimalist rear facade with strategic windows. "
+      }
+    ],
+    "id": "p_1792655071394"
+  }
+]
