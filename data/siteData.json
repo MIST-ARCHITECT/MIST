@@ -1,7 +1,7 @@
 {
   "adminConfig": {
     "id": "admin",
-    "password": "mist2025"
+    "password": "mist3157"
   },
   "studioName": "MIST ARCHITECTURE",
   "estYear": "2020",
@@ -35,5 +35,5 @@
   "naverBlogUrl": "https://blog.naver.com/mist5298",
   "instagramUrl": "",
   "drawingRoomImage": "/src/assets/images/drawing_room_empty_1792300107736.jpg",
-  "adminPasswordHash": "mist2025"
+  "adminPasswordHash": "mist3157"
 }
